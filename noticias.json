@@ -1,126 +1,86 @@
 {
   "source": "Radio Guaicui - Noticias",
-  "updated_at": "2026-12-17T19:21:29.238002+00:00",
+  "updated_at": "2026-12-17T22:57:52.675347+00:00",
   "items": [
     {
-      "title": "[AGÊNCIA BRASIL] Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026"
+      "title": "[CNN BRASIL] Justiça determina que B3 transfira 10,7 milhões de ações ao BRB",
+      "link": "https://www.cnnbrasil.com.br/economia/money/negocios/justica-determina-que-b3-transfira-107-milhoes-de-acoes-ao-brb/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil"
+      "title": "[CNN BRASIL] CNN Brasil prepara programação especial de fim de ano",
+      "link": "https://www.cnnbrasil.com.br/nacional/cnn-brasil-prepara-programacao-especial-de-fim-de-ano/"
     },
     {
-      "title": "[CNN BRASIL] Sobe para sete número de mortes causadas pelas chuvas em Minas Gerais",
-      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/sobe-para-sete-numero-de-mortes-causadas-pelas-chuvas-em-minas-gerais/"
+      "title": "[AGÊNCIA BRASIL] Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa"
     },
     {
-      "title": "[MINAS GERAIS] Fapemig amplia investimentos e fortalece ciência e inovação em Minas Gerais - Agência Minas",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzFReXgxSWZPV0dvZjFEdGtENlp5M0lYVGZyQUllZlEyU0VCZUtZVmtsX05zSFdEQkFjMkstRXVqWkZ6SGhtSDNnQVRnaE9xM19sZk1BRWRLRjVRRF80U0kzbEl5NXhFNk5mM2hJS296UUk1VnE2MVVBNmQ4RmVJalF2YXB6YTdfSkJBRDFKc3lZYWpfVFBMWmxQLTlTeHg5VHlTVkNRSk91WVJVdnUyYmVjSU4zckRyNHc?oc=5"
+      "title": "[AGÊNCIA BRASIL] Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes"
     },
     {
-      "title": "[CNN BRASIL] O custo de produzir em um país de potencialidades",
-      "link": "https://www.cnnbrasil.com.br/infra/o-custo-de-produzir-em-um-pais-de-potencialidades/"
+      "title": "[AGÊNCIA BRASIL] Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Santos e Athletico-PR conhecem adversários na Pré-Libertadores",
-      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/santos-e-athletico-pr-conhecem-adversarios-na-pre-libertadores"
+      "title": "[AGÊNCIA BRASIL] Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp"
     },
     {
-      "title": "[CNN BRASIL] Com proposta única, Inframerica mantém concessão do aeroporto de Brasília",
-      "link": "https://www.cnnbrasil.com.br/infra/com-proposta-unica-inframerica-mantem-concessao-do-aeroporto-de-brasilia/"
+      "title": "[AGÊNCIA BRASIL] Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta"
     },
     {
-      "title": "[CNN BRASIL] Sergio Moro é diplomado pelo TRE-PR como governador do Paraná",
-      "link": "https://www.cnnbrasil.com.br/politica/sergio-moro-e-diplomado-pelo-tre-pr-como-governador-do-parana/"
+      "title": "[CNN BRASIL] STF tem 7 votos a favor de medida contra “pautas-bomba” no Congresso",
+      "link": "https://www.cnnbrasil.com.br/politica/stf-pautas-bomba-no-congresso/"
     },
     {
-      "title": "[MINAS GERAIS] Cleitinho, Gilmar e Aécio discutem dívida de Minas Gerais - VEJA",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZaWkprMHlfci1ZZGpsMWhudFhlTkFYOTZiMm56ZXQzRTBUejFva0Exa1FBdGZSVWxxU2E2Z1laZ2JQaUhrd0wzUzd3ek9ZdC1ZNGFZdW9nLU45VVY4YWJicl92aUY0aTdvajM4RVk5OEd1S0l4Z1B6NUNfb2RFSFQ2UklxTkdCRWtZS05YNHktdjh1?oc=5"
+      "title": "[AGÊNCIA BRASIL] TSE suspende diplomação de Deltan Dallagnol",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol"
     },
     {
-      "title": "[CNN BRASIL] Dallagnol é diplomado como senador no Paraná em meio a impasse no TSE e STF",
-      "link": "https://www.cnnbrasil.com.br/politica/dallagnol-e-diplomado-como-senador-no-parana-em-meio-a-impasse-no-tse-e-stf/"
+      "title": "[AGÊNCIA BRASIL] Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento"
     },
     {
-      "title": "[MINAS GERAIS] Governo Federal mobiliza equipes para conter danos ambientais e proteger população em Minas Gerais - www.gov.br",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ28yajBEVC01aTB6dzk2RTVycVptUXppY1BIQlRfR2JQVFV1dFp6aEJvWWdYb2lPb2ZCYjlTZ1djdHNnTVNUaVN1Y2Y2TUVYWkFSVW55OHlTVlJscGFVa1R0NVNROVkyU245amp6cElhVWlMcnYtdTkwRjlTVFo5X0tZUjdXOUFxbUctTy0weXJsQXBhN01qeUtIRjgzYjZ2RWN3eUIzaWJqdUZBdWlpSVJpRjItdklSQkJ5aFVLX29hVkNvV2xCZ1Jhc3Y2N0VYMWc?oc=5"
+      "title": "[CNN BRASIL] CMN proíbe bancos de manter sede em escritórios virtuais",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cmn-proibe-bancos-de-manter-sede-em-escritorios-virtuais/"
     },
     {
-      "title": "[MINAS GERAIS] Planeta Brasil | Minas Gerais - Ticketmaster Brasil",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMXdMQnFTTGgtYXlMSk1mSHRVV3h1RXVWVkVldmNaUnNORzFzQkt6cW9kQnE5czY0cURsUFk4NUg3S2oxSEFuc3hZMVlJUVFhcjcxUF9wdEQ4MkxyaGpPRlZzQWJ2dnp4WkpsY205V1lPcXFiNnA5SGZac0dLRnpKcWxGWjZOQS1vdzQ2eg?oc=5"
+      "title": "[CNN BRASIL] Maduro e Cilia são como qualquer traficante ou torturador, dizem promotores",
+      "link": "https://www.cnnbrasil.com.br/internacional/maduro-e-cilia-sao-como-qualquer-traficante-ou-torturador-dizem-promotores/"
     },
     {
-      "title": "[CNN BRASIL] Anvisa detecta agrotóxicos irregulares em amostras de morango e maracujá",
-      "link": "https://www.cnnbrasil.com.br/saude/anvisa-detecta-agrotoxicos-irregulares-em-amostras-de-morango-e-maracuja/"
+      "title": "[AGÊNCIA BRASIL] BRB continuará público após acordo para enfrentar crise, diz Celina",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina"
     },
     {
-      "title": "[MINAS GERAIS] Defesa Civil descarta suspensão de captação de água do Rio Doce no ES após acidente em Minas Gerais - G1",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVll2V2ZZb0JMWXdUOUxBUko1QmZCUVVJMFN3eTgycXRPZzJSekdoRktldnJHUHlhOXJSNFpZVTRWZTRPWHJ4aUJpRUkwSUxmMGVpRExMSS1XMGVlRWFuazR3cnA2ajk3ZzRTZ2cwWjNiN0N4VElrN014aDlYTEtHOWJfeEVEZ2l6M21vcDliYkt3VEUyU1dHUms0SWVfU051Z2QwekJpWEpsN1BvekxnYW1Ca1VRdHExTmpIVmY5Mk1iUUtqLWdRRlJJcnZGTk1MV0VkRlRtRi1iY3d4VGFQdzY5cWtocUM4bThQMld1UDluX3RTQVHSAYQCQVVfeXFMT0dDRmR3MFpiT3FId3p3WGw2SS1fajNzTVlXMl9WQnVTRVdKUTFhR0hPUENQMTN3dS1KSjkwSFk3VEFUanNuNV9weUxNbjRmSVNvdnZod3F4OXRDRnVrbURwWUpFYU9kX0JWcWlIdjNGZndsNWlOWnVOSjh6M3RqLVVWdnJvWGl1NUk3RXNtcVpsdkZRLVVIeENyMUxpc05SbEI5TFY5dTAxWHpsMEY4dVViTjRQQTgxbE4xMk9VVXd0VDU5ekdPeTdaZlN2bHpyS1ZhSzV0Q1pTcGNvc1JsQzdZTmhaSkhCcHhtQUNtOGhOV1ZBMlZHS09BRWN1ZWFSRk5melg?oc=5"
+      "title": "[AGÊNCIA BRASIL] Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Moraes inicia revisão de penas de condenados pelo 8 de janeiro",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro"
+      "title": "[AGÊNCIA BRASIL] Gilmar pede sessão urgente para limitar decisões individuais no STF",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf"
     },
     {
-      "title": "[CNN BRASIL] Lagarde: BCE está sob “nuvem de incerteza” e não garante rumo dos juros",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lagarde-bce-esta-sob-nuvem-de-incerteza-e-nao-deve-se-comprometer-com-trajetoria-de-juros/"
+      "title": "[CNN BRASIL] Libertadores terá mudança de regra no mata-mata em 2027; entenda",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/libertadores-tera-mudanca-de-regra-no-mata-mata-em-2027-entenda/"
     },
     {
-      "title": "[CNN BRASIL] Sada Cruzeiro é surpreendido, perde pro Al Ahly e se despede do Mundial",
-      "link": "https://www.cnnbrasil.com.br/esportes/volei/sada-cruzeiro-e-surpreendido-perde-pro-al-ahly-e-se-despede-do-mundial/"
+      "title": "[CNN BRASIL] Discussão de estagflação ainda está viva, diz Caruso, do Santander",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/discussao-de-estagflacao-ainda-esta-viva-diz-caruso-do-santander/"
     },
     {
-      "title": "[MINAS GERAIS] Cemig firma acordo de R$ 329,5 milhões com Governo de Minas Gerais - UOL Economia",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPenNHZ2puUzVGblp3ZXhZR21vaS1qM1I3YWt4VEoyNVg0Z3hqN1BWOFMtSktPbW5HT2w4dl9DQmt6bkxUc1dVYWdudXp5dDVKNE1LcUpicmVyZ0NJd3RhUUJMRFZkUHRhMUhERlFFem9ZV1c1UzB2MVcxOFVTYzF0YnlBZFo5cmlWYmpEbUEtcGR0bENwdDZqdEdLenJmeFVnSlJDYXdQcnBQRjBWUWQ1UzN4bkMwd3QtTWNFbVhJS1pCemtf?oc=5"
+      "title": "[CNN BRASIL] Dona de clínica de bronzeamento artificial é presa no Rio de Janeiro",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/dona-de-clinica-de-bronzeamento-artificial-e-presa-no-rio-de-janeiro/"
     },
     {
-      "title": "[MINAS GERAIS] Cleitinho ensaia conciliação política diante de desafios da gestão em Minas - Folha de S.Paulo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnY4d2VGbi1WNUdmNEtrZS1qNTZTU2FTMm1QQWdkQ0NwU3RldExTUG8wT2NDV01yS0x0Z1A3ZEJZTVE2SkxmcDVrLUU1RWlOMGN6QXZDN1RHS3RDTjNIbWpYakNLVi1wb3FxMklWQVFtVS1JOUMxSUJNZTBLVHN1cW0tbGMxbUNsc1pTLTJUZzl0a2h4LWhUS0RjRUdCbzB4MS1WVVBacXJPdDdNemFMbVZJdjRqTnYxT3gyTmlvVGFNYkU?oc=5"
+      "title": "[CNN BRASIL] Maduro alega imunidade soberana e pede que juíza dos EUA arquive processo",
+      "link": "https://www.cnnbrasil.com.br/internacional/maduro-alega-imunidade-soberana-e-pede-que-juiza-dos-eua-arquive-processo/"
     },
     {
-      "title": "[MINAS GERAIS] Consórcio arremata ferrovia que passa pelo Sul de Minas em leilão na B3 - G1",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWhEZUNrVExJZVQ3eGtweF9MVVU2Rk9BUk9YN3hEQUxEOHRYeGcxdGFwbnZRZlRjRktIS2JIXzU1ZmphWlZBNEFzMGVSaXVaakgyNDhWRlU5QUFNLTFBczJmRzVOUmpVb0dhUno0YWJ2aWM5N3R5ZlZEQ2ZReXFXbTJHb2Y3cGxpclFrU0tnSEJmWlpudUdnQkk1VkFHNkQxZHZEM1F4UkZIRUJWMHdMckM4SDZkWG50czhEdHdIMEJEZk9iZHRLRG1qNVM2UdIB3AFBVV95cUxPN1BFXzVUWHdiTFBVYXdiWDF0TFhzaU5adlNVMUR2THB2OXM5X25zT19iOUEwYVdXaGhsczc3SWZWZnpTbjFfVGRsREp6N3h3NUZnZExhaHF2OW5YTW5MZW55Z3hXa3dKbzBXYV9iYVJZZkJ0UW50NGY4NDVoRE9EdWZrbFFMTEE0SHhmYV8tc2gtdEpBNXNlMlBqN1ZaZHNxcUdURFkzMUJ3akpnTWpDNFkwR2c3YnA2ei15cno2N25MWUN6ZFFmZ0lYak9OSlJRdktqMHZFbmhxbUIx?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] Novas informações sobre acidente em Minas Gerais apontam cenário mais favorável para Colatina - Prefeitura Municipal de Colatina",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSmZEOFFLR1BIUzF5a3dhclpvS3BOQjM4Q1UySTZJVV9kVmphY1VGOU05R3ZTMzJHS1JMQUMyelpBMkxfdkVfV0NwaWNRdGl0SHlLdFVIVnM4Y0VTYUs0Z0xZVEE4emJXNlRSbEhsejY3MWlKdFpyMTNZUVZ4V2VvcjV1MWlHYlROM1pLbVZ4SmJHaWNSWWVHeWJhRHg3SmM2MVhHQVBaWk94eHZFRXhZUjJ4eUdqX3liQjdaZDJldmo4aEszd1diT2VvVy1ENXlsd3ZNZ21JQzgzMDVhWHNDX25UOW5EVldX?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Governo pode devolver outorgas para facilitar fim das bets",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-pode-devolver-outorgas-para-facilitar-fim-das-bets"
-    },
-    {
-      "title": "[CNN BRASIL] Desigualdade social é o maior obstáculo para a paz no Brasil, aponta estudo",
-      "link": "https://www.cnnbrasil.com.br/nacional/brasil/desigualdade-social-e-o-maior-obstaculo-para-a-paz-no-brasil-aponta-estudo/"
-    },
-    {
-      "title": "[MINAS GERAIS] Dos 12 nomes anunciados por Cleitinho para o primeiro escalão do governo de MG, apenas dois são de mulheres - G1",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONUIzdWEyZW1TdWhVanU0d3JIZk9DZ1hFaXlXdm1LeXNvMUNoZmktQ0MwM0t4OFBfUlBCeGg4cE9YU2tfbHR1bEpiU0VXWUVpZkRPZG84aENDcXNFSTZpN2RUc05YT29kb1k1dHBvUTcxOTM5dnVtbm1ILXRRVVh6RmRLRmJmTVhkaXRiYW0yU0FFRWtxdVlnOXphcFk0Q2pYVjhobGtadVhiZnF1MlBSUWlTSndKYlBwdkw4cXlkZEtHQmZpMUNydUYzelh5MDVIc2Y0UEJ6VDBBc3A1emxzcFZoN0xJdWdjWDdwa2NLb2F3R1ZHRjdLUlliOEjSAYsCQVVfeXFMUDRSemJ3ZE55Wm1Kd203WUl5MVdsYVFCVUJhY09qNzBkUmxSRUZVeFRVY0lFNkJ4akRHNDhfMDR0aWJTc3ZPdGdtbkNiRjhiX1k5bzh6SXFOVUFtYUNmSFNNc3FmSnlvSVJFdmRFMWUyNm9RS05XbzYxY0lrOUdkdTR1VVl2dmdIX1NaSUVKRGkwOEZTUFlEYnRXUXBoRmoxX1ViWlN6Ylk4Z3Axb2I2VzVYN3k3ZERHbkVtazBFUXppVlBQWVdlV3Q4VWtxVnRxWjRDVDVzODNtdTJ2WGJyem5ONEpfOUpsNnVKUXpSU28ta3hlTjg1OFFwd1ZsQnJEUUVWMnRaVjVQTzJB?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] STM mantém penas de militares por furto de armas do Exército em SP",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista"
-    },
-    {
-      "title": "[CNN BRASIL] Corinthians: Dívida de R$ 13,5 milhões bloqueia registro de atletas",
-      "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-divida-de-r-135-milhoes-bloqueia-registro-de-atletas/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
-      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Galípolo vê risco em punir bancos por recusar serviços a políticos",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Catálogo reúne informações de quase 190 mil espécies da biodiversidade",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/catalogo-reune-informacoes-de-quase-190-mil-especies-da-biodiversidade"
+      "title": "[CNN BRASIL] Show de Shakira no Réveillon de Balneário Camboriú é cancelado; entenda",
+      "link": "https://www.cnnbrasil.com.br/pop/musica/show-de-shakira-no-reveillon-de-balneario-camboriu-e-cancelado-entenda/"
     }
   ]
 }
