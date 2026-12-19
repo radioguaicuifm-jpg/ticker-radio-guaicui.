@@ -1,26 +1,74 @@
 {
   "source": "Radio Guaicui - Noticias",
-  "updated_at": "2026-12-19T02:27:55.624574+00:00",
+  "updated_at": "2026-12-19T08:26:11.973329+00:00",
   "items": [
     {
-      "title": "[CNN BRASIL] Boulos, Erika Hilton e outras lideranças deixam o PSOL e se filiam ao PT em ato com Lula",
-      "link": "https://www.cnnbrasil.com.br/politica/boulos-erika-hilton-e-outras-liderancas-deixam-o-psol-e-se-filiam-ao-pt-em-ato-com-lula/"
+      "title": "[CNN BRASIL] Cenário de estagflação em 2027 ganha força com desaceleração das atividades e inflação pressionada",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cenario-de-estagflacao-em-2027-ganha-forca-com-desaceleracao-das-atividades-e-inflacao-pressionada/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] STF mantém início da reforma tributária em janeiro de 2027",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+      "title": "[AGÊNCIA BRASIL] Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares"
     },
     {
-      "title": "[AGÊNCIA BRASIL] BC limita repasses de dinheiro à noite e nos fins de semana",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
+      "title": "[AGÊNCIA BRASIL] AGU processa Meta e TikTok por lucros com anúncios de bets",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
+    },
+    {
+      "title": "[CNN BRASIL] Fachin vê proposta de Gilmar como alternativa para conter “guerra de liminares” no STF",
+      "link": "https://www.cnnbrasil.com.br/politica/fachin-ve-proposta-de-gilmar-como-alternativa-para-conter-guerra-de-liminares-no-stf/"
+    },
+    {
+      "title": "[CNN BRASIL] Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
+      "link": "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-hugo-tenta-travar-articulacoes-do-pl-e-alcolumbre-usara-recesso-para-buscar-apoio-da-direita/"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro"
+    },
+    {
+      "title": "[CNN BRASIL] Jovens têm maior proporção de pessoas sem religião, aponta IBGE",
+      "link": "https://www.cnnbrasil.com.br/nacional/brasil/jovens-tem-maior-proporcao-de-pessoas-sem-religiao-aponta-ibge/"
+    },
+    {
+      "title": "[CNN BRASIL] Trump pode pagar caro por ofensiva contra o regime de Cuba, diz especialista",
+      "link": "https://www.cnnbrasil.com.br/internacional/trump-pode-pagar-caro-por-ofensiva-contra-o-regime-de-cuba-diz-especialista/"
+    },
+    {
+      "title": "[CNN BRASIL] EUA intensificam pressão sobre Cuba; Havana se prepara para possível invasão militar",
+      "link": "https://www.cnnbrasil.com.br/internacional/eua-intensificam-pressao-sobre-cuba-havana-se-prepara-para-possivel-invasao-militar/"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Governo lança projeto para ampliar cidadania digital em favelas",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Homicídio e feminicídio registram queda em 2026, aponta ministério",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
+    },
+    {
+      "title": "[CNN BRASIL] EUA tentam controlar venda de chips à China: como isso já deu errado antes?",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-tentam-controlar-venda-de-chips-a-china-como-isso-ja-deu-errado-antes/"
+    },
+    {
+      "title": "[CNN BRASIL] IBGE: mais da metade dos brasileiros de 15 a 59 anos vive em União conjugal",
+      "link": "https://www.cnnbrasil.com.br/nacional/brasil/ibge-mais-da-metade-dos-brasileiros-de-15-a-59-anos-vive-em-uniao-conjugal/"
     },
     {
       "title": "[AGÊNCIA BRASIL] Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox"
     },
     {
-      "title": "[MINAS GERAIS] Concurso da SEE-MG tem 3 mil excedentes nomeados pelo Governo de Minas - Agência Minas",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTW5HRXFkMTdWTFRyZHMxMXJOa0RpQW1GNTRmREdCOG14MmZQME84dTJjQnI1RFlzVm4xajNKdEd4eFZrWVoyN3YyWVBFaUpLMlhncHY0ZzN2RkxiNENxZVFUUHFTZGFqUDJsaE50RWxZMzZScjRvWkZJaDR0Y01WRGtrOHBaQkF1a3E3Y01lWjRuanhJRTV2c1RYREhNS0N2V3Bkb1VxZGxqZ0dFVk1mcW1fMA?oc=5"
+      "title": "[CNN BRASIL] Supremo precisa de mudança profunda e troca de ministros, diz jurista",
+      "link": "https://www.cnnbrasil.com.br/politica/supremo-precisa-de-mudanca-profunda-e-troca-de-ministros-diz-jurista/"
+    },
+    {
+      "title": "[CNN BRASIL] Fachin superará as guerras de liminares no STF, mas com dificuldades, diz especialista",
+      "link": "https://www.cnnbrasil.com.br/politica/fachin-superara-as-guerras-de-liminares-no-stf-mas-com-dificuldades-diz-especialista/"
     },
     {
       "title": "[AGÊNCIA BRASIL] Novas manchas de óleo devem chegar ao litoral da Paraíba",
@@ -31,96 +79,8 @@
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"
     },
     {
-      "title": "[MINAS GERAIS] TRE diploma os eleitos em Minas Gerais - Tribunal Regional Eleitoral de Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzFxejlvdmh0aE9FeEVKTndjSmduMWNyYnNKWDV0YThsOS15T25XcUNYMDZJUFNRYXVmTTJ6aGJpc0hYdnp0QmNZbVhzVWQySkNCeVYtZ0x3RlRtLUprS0UxVHJUMEVBN2FTZ1JEZ3dzWVJNRkxQS3BfYTdmcml0eTY0Uzc0OXJaSGVmMkMtcFdqVnFnd29jWjkzMk9CUTRl?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] Mostra em Minas Gerais percorre a história da evolução humana | Radioagência Nacional - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLUFaamFnZmd5NUNaMUV0QjY2NnU3SEpXamt1eTNoTU1xN0pIemVvanZMemtLNFZkYjNiZnpzSFg4SW1fUzNiYmtDV2hWNjNMY2E2a0JfakZ6ZHVuMmlOSVhUcjl0UXVKeFBybU1MY3VOSGhYdk1ONWsyZFIxVm5NYmV4VDM3c0lENWZ6RlItMno5eE1qSWh6aUFsc18wUGNrNk9KWU9zZXBBakh0dFJPTnhjQ2FlLWltbHNRNXRNNGI5S2xwRUZKbDhBZW1CaGFLbVE?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Militância do PT recebe soldados valorosos, diz Erika Hilton durante filiação",
-      "link": "https://www.cnnbrasil.com.br/politica/militancia-do-pt-recebe-soldados-valorosos-diz-erika-hilton-durante-filiacao/"
-    },
-    {
-      "title": "[MINAS GERAIS] IPVA 2027: veja os valores, descontos e datas de pagamento em Minas Gerais - Quatro Rodas",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUdHN2RCakMtNGllUTNIWExmY0U4RHRPc0RuQlhzY05KOWswU19ORTRZaXg1aW9nbnBiVTZmOWdTa2RLZ2RCbFdnV0c3VU9sZUw3T3Bsc25xSEVSN3l6aG9Lb2NlTVBfa3FtU05xbURoc1RoeWFWcHFMdlZsTi1GRlVaMDExV3FwSnBWOTVkRXVPblV1dEtEQVhTcU4wYUZYaGN4cmNnQzN5eUozNlRPbHRIb3RCZw?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
-      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro"
-    },
-    {
-      "title": "[MINAS GERAIS] Deputadas e deputados da Assembleia são diplomados pelo TRE-MG - Portal da Assembleia Legislativa de Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblpEeGhSdmh2LXBoSXBpWE1UaUVVQXpaN2VUWEM4a0lJM1lTUjN2U2MxRGZCalhSUXlacmNSUmdpR19Gdmc0NFoxbWhvVHo4UC1ORXRUaFVDYndTUklZM1doZzdubDJIVkI2X2FUN0lPM2RpS0RrQUtha1ZKQW1IZXMxd0tfeTJhY0VSSURjbmRDem1zcjktQnFySFBDWDdId2VGcVR3WERVb25qM0x1V3RNRGhsUXQ0?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] EUA deportam cubanos para o México ao mesmo tempo em que cortam ajuda destinada a recebê-los",
-      "link": "https://www.cnnbrasil.com.br/internacional/eua-deportam-cubanos-para-o-mexico-ao-mesmo-tempo-em-que-cortam-ajuda-destinada-a-recebe-los/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Homicídio e feminicídio registram queda em 2026, aponta ministério",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio"
-    },
-    {
-      "title": "[CNN BRASIL] BRB deve publicar balanço positivo na próxima semana, diz Celina",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brb-deve-publicar-balanco-positivo-na-proxima-semana-diz-celina/"
-    },
-    {
-      "title": "[CNN BRASIL] Trump ameaça retirar tropas americanas da Coreia do Sul",
-      "link": "https://www.cnnbrasil.com.br/internacional/trump-ameaca-retirar-tropas-americanas-da-coreia-do-sul/"
-    },
-    {
-      "title": "[MINAS GERAIS] SEF/MG automatiza autorização para facilitar pagamento do ICMS/ST - Fazenda MG",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTnh0alM1VGp2Qkx3U05fX2IwSER4akttV0JNYkRySk1HWnhmOXVRdldjcHhKUDY4N1FFaU9tczhsbHRnUWwtYzhwazFhWFByUy1lOXVVUDBRX0VzY2x1ZU9wa1NKcUZnNU92RGU4RjA?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] STF encerra o ano sob tensão e leva crise para 2027",
-      "link": "https://www.cnnbrasil.com.br/politica/stf-encerra-o-ano-sob-tensao-e-leva-crise-para-2027/"
-    },
-    {
-      "title": "[CNN BRASIL] Relatório da FAB revela causas do acidente de avião que matou arquiteto chinês e cineastas no Pantanal",
-      "link": "https://www.cnnbrasil.com.br/nacional/brasil/relatorio-da-fab-revela-causas-do-acidente-de-aviao-que-matou-arquiteto-chines-e-cineastas-no-pantanal/"
-    },
-    {
-      "title": "[CNN BRASIL] Lula critica fundo partidário, emendas e diz que PSOL “tem dado uma lição em nós” durante filiações ao PT",
-      "link": "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz"
-    },
-    {
-      "title": "[MINAS GERAIS] Plantão e prazos processuais: confira o funcionamento da Justiça do Trabalho em Minas Gerais durante o recesso forense - TRT-MG",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcTVicVVwWUdwMjEyYzZMOE1McXB2X0s1WmZ1bFQ2VVJ4R2I5a3pnd2dPQ2FqLTJVQkxPdExFbnh2SW0wT2FmR3NjcmtITUZyX3hsckV6M0p5WkY2UXd1Mi1XeU5tZWpEcS0xS0JpMmdqZ1pZTVRkWUNUZ2wyLTJsUTY3cEtZRDN4a0lKNXN2ZHNDYjlCV015QzZEYThrcy1mZkhubFNDOWg3NmVEOUxVaFVnVTkySW42Wkh1bHc5bnVldExlQ0xMRzhHWEJhZE5jM055djZVbU5lYmVDYUxkYThwalpuZDQ?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] AGU processa Meta e TikTok por lucros com anúncios de bets",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
-    },
-    {
-      "title": "[CNN BRASIL] Disputa pelo título mundial de surfe é adiada; Gabriel Medina é favorito",
-      "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/disputa-pelo-titulo-mundial-de-surfe-e-adiada-gabriel-medina-e-favorito/"
-    },
-    {
-      "title": "[MINAS GERAIS] Operação apura uso de verba do SUS em MG para comprar viagens, joias e roupas de grife - UOL Notícias",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOTZ5MGc1eW13SDVyN3pRQWpQVENHRHBzTFZ3TTRIZXNZZC1oNHJMVmJGWHlpMzhoeWZkNUkzLTZ1bFdQNk9fNU16Q19FdFBaN1lONVJ5S1BXd1I3RXVMRTE4LUVUcTlIcEZEd2pmX3A1VDJVMmVsNGhRalFpc1pjZ3hSZ0R1U0x4blQ4emctemJiRXhjNzU0bXZJeXFaVG0taGNLRXdiLXpuYzNaTkxqWnJvcDhOVGFnMFZ2bjJQZWdDdXFXdmVLOUo4cUFsRmtiR2xuVG1OU2xfUQ?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] PT é a representação da esquerda popular, diz Boulos durante filiação",
-      "link": "https://www.cnnbrasil.com.br/politica/pt-e-a-representacao-da-esquerda-popular-diz-boulos-durante-filiacao/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Governo lança projeto para ampliar cidadania digital em favelas",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas"
-    },
-    {
-      "title": "[MINAS GERAIS] MPF processa influenciador e redes sociais por discurso de ódio contra deputada Ana Elisa - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSVc2WnVPTHZBQjlSencxM05OY2tENGNDSlFKZjEzUWctRk1zVV81ZWJmVDdLa1pGNlFYQzRjZk40Si03ZTl4eGxERkctMjd0bExLRF9oanF1TEtZX00yRE5PSGktdWJGVUJRYVZWS2RjT0N6S2NrRFNMT2JTbVFqVE0ySGtRbTFzVFAwMVFwM043dDZNUHJaZk1pLUpud0xuUHZqdGN2aHdFSlZ5Nk40S1RkQVBGOE1oTjVQSXpHc1Z3SXdWZnVMOXBuVWl5Snhaekk2NWdUUFU4Y0RwRUZRWFNKeWd6Z9IB9AFBVV95cUxPdVAxdFpNVG5jRS1UdUtVd25RZ2YxRkZIMXRYX2tEWEFId1R3SGVraXJqVXFsdTZFWjkzdFhNb2V1QzhjdEMwcUVQeDJUeEc5WW9VMmRLUUtta3Z2cWN2amNzSWhvdzU2cnI2NUpGYS1PdklxRVFiWmo0ZFpyRDRNNjdaekxKWjl2d1g5VmpSNWxPNVd2cmxBZ3ZvZ3Q5MGM5NFRuNmxKaUVKYVpzWlZPTGJCMnVSYkcxQW44OUZKZzBSZjMtSncxUXNyQm9DOEtaQXFXWEhDUHAzRk1wZ015XzRDRDZiSURPVzFieDUtZERYcnFp?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] CBMMG conta com novo coronel após promoção assinada pelo governador - Corpo de Bombeiros Militar de Minas Gerais",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmJrenQtVXZyMUkyYUZVMmJTSmlMek5ZMGozTTExT2dLd2I2a0g2dW42TTZwN09qa3BnR190MEozRmVackhuRHdKU1ZxWTh2cGJMMFgzS2RVbkNrei1CRWgxQnY0UXBJb25jclNvaG1sM1BlUVE0TUhXN2FraVRKckdKZEZnemN0U0ljZDBfeGYxUFVUajNpdmpRNA?oc=5"
+      "title": "[AGÊNCIA BRASIL] BC limita repasses de dinheiro à noite e nos fins de semana",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana"
     }
   ]
 }
