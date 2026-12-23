@@ -1,82 +1,94 @@
 {
   "source": "Radio Guaicui - Noticias",
-  "updated_at": "2026-12-23T01:13:11.937349+00:00",
+  "updated_at": "2026-12-23T07:18:23.198678+00:00",
   "items": [
+    {
+      "title": "[AGÊNCIA BRASIL] Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste"
+    },
+    {
+      "title": "[CNN BRASIL] Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+      "link": "https://www.cnnbrasil.com.br/politica/trabuco-aguarda-aval-de-lula-para-anunciar-equipe-da-fazenda/"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao"
+    },
+    {
+      "title": "[MINAS GERAIS] Ministério da Saúde envia 1 mil frascos de vacina contra Mpox para Minas Gerais - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkd3M2dUTENuRUlTUWdpdDEwcGtBUG8yQzQ3d0JIa0xVUklGekNnTTdab2ZMclhSNGdtUmNDS292aS1lVGVISFpaRWIxcUNKR3d3Tkp5T3oxOXdnMEFsbHA3dGRDSzRMNWdXV2RobnNzWDhFdjhJZzF3c2p0bHY1amhrQ1VrcHlxaGhkQy1OYXhFR08zS0JCY2pWWURhZFZlWTdFS1BjYjVFM3Fjalp6Tm9kUG5GbndsN3RQYU1LTzdaZw?oc=5"
+    },
+    {
+      "title": "[MINAS GERAIS] Férias: 10 lugares para visitar em BH e região - G1",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOG5abHh6b2trX1ZkN0FpU0x3ZGRVRVRLSER6bG40NEo4bTVpR3ZJd3REYmVfakdMb3h6QjRIMzloakI4ZW5vcHVMeWl4V2s2bUt2VTJ5dnlhdmdET1lxX0RPaFJsMzJaQ1haS3liWWVDdExYSDEzcGViSllPMHNjME8tUk9JbTZGbTNvN0hEOXdJR1RCMjZpb3JZUDV1N1dQaUNMWlNfZ2Ntem_SAboBQVVfeXFMUFFYUU15Y1VyUVV0Yzc4Nml2UUhjRFEza3VBd1ptLXdTSUpZQ2VHUVE5bGhQUGNTTF9sS2RLUWZIaDFPLVlwb29mVGJoWVI4UnBWRUVlU0NvR29tU3JwYWhnVE4yaEhwdFN5MGJzSVVVY1VqSWtDT1RiZzVfWVVfSUNLOEszTDdnWm81THROSXNxUG1NSUo5YW82NFNaSXFEWk5pRTd5UHpFZUYzSzdFUzhEU1hWQkZsMTRB?oc=5"
+    },
+    {
+      "title": "[MINAS GERAIS] Minas Gerais recebe mil frascos de vacina contra mpox; veja quem pode se imunizar - Portal UAI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT2d3ZnlEQzYyR3Bxd0IzbmpHUzNQUmxRN1dMbFBTTVIzeUtsWkxPcnBEU3VfRlpUTDYwYmEzelZWeXhGUzh2QlJiWGkwVWhDOUkteHNjOF8tLUhtVk5ZVTYwOU90NHJEQTRRLXV0STg2QWs4X2U5TWF5S1ozTjB3S2tHYXNiTkRKQkVCc2RhNNIBlAFBVV95cUxPMnNxN2dQZVRqQmlKcURCSHpocEVQcGlOQ2VqSnBoRWptRm1GVTZaMXpCLWxfYXl6QTYtWXJiTl84MXctdkZKYWNldlVkLWt0LWVCWkh0OE56ekc0dVFVd195R3ZEajlidTBsYVFGVXBsNEV3RWVqUWpvc0VHS2NnaTJGYTJyaGg3VkcyVDFHa3pjYldW?oc=5"
+    },
     {
       "title": "[AGÊNCIA BRASIL] Celina envia à Câmara projeto para executar reestruturação do BRB",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb"
     },
     {
-      "title": "[MINAS GERAIS] Minas Gerais recebe vacinas contra MPOX e inicia distribuição - R7",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEpRYklqaVA5VVBGVGpsYjNJNG9Qdkd3UzFXTVZ2dlZ2OUJ2c2huUnhrS093WUN5a1BiQjRWUkFhX2FsdUVRUFFFdnQ0RFVRNzlFUTltamFZZTdCTlhsX25rZW5JRlQxZ1lHLWNhS3lReU85YjZ1bjlzamtiLXdXalV4YkZITk9YclVoa3R3M29kV2VvZ1NlZDhPUnRja0RfNWNaRTA4VW05elBEUmNsd25DaENoWlVLbXZtU2VoSzJDWnVCOG1xeEpLRQ?oc=5"
+      "title": "[CNN BRASIL] Novo embaixador dos EUA comemora aval do Planalto: “Mal podemos esperar para ir ao Brasil”",
+      "link": "https://www.cnnbrasil.com.br/internacional/novo-embaixador-dos-eua-comemora-aval-do-governo-mal-podemos-esperar-para-ir-ao-brasil/"
     },
     {
-      "title": "[CNN BRASIL] Granja Faria posterga pagamento de distribuição de lucros de 2026 para 2027",
-      "link": "https://www.cnnbrasil.com.br/agro/granja-faria-posterga-pagamento-de-distribuicao-de-lucros-de-2026-para-2027/"
+      "title": "[MINAS GERAIS] Homem morre após acidente com trator em Turvolândia, MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjFxXzFsQUZfWEpVTTlQaHZtT3VIRFNmdjhOaEUtWE1wSXg3dUdkZDd5V21wTERnZGhvcEtvMlBXcEtJa0NqRGdKYU83cERGcXM1Qmhad2hEX2ViXzQ0cjNybExza2pZU3JveWpHSUg5b1dxTXZzcGJTOE5SNm1EZ2N3VFc4SHpiTnNTMHFIak1qUGVmVEpNMDNodHhkdFNRQ2JBRjk2VW95Vkt0QW5UMTFMc2x6RFXSAcYBQVVfeXFMTkstMGJsajF6M1NBenc1UHZ5YU9pRUljbGltQjJQSHhEYUd5Z0tFLVVfZ3V2eVJ6U1pmcV9FbkxCV3VPTzNvRUlpLXpRSTl5M2xEcHZ5eVJFSVZ4TWFhYm80VHA5Tmtscjd4b205eHB1SXNMOWVYWkc1cmpidTJZRG95bVNPaEJBd2VfOHZuSzluVkstWjBWZkpVUzBxM2UwR0JobnVOUXBVNjNIdGM0U19lWW1pUlhteGh5akRRckJlOEhGVTd3?oc=5"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+      "title": "[CNN BRASIL] Após encontro com Trump, Israel admite diálogo com a Síria, mas descarta retirada de tropas",
+      "link": "https://www.cnnbrasil.com.br/internacional/apos-encontro-com-trump-israel-admite-dialogo-com-a-siria-mas-descarta-retirada-de-tropas/"
     },
     {
-      "title": "[MINAS GERAIS] VÍDEO: Chuva provoca alagamentos, queda de árvore e destelhamento de casa em Cambuí, MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObW00bWN3eDZmcjgwX3V6ZUZiNTd0ek1hejRJQnNuR25iczBwRG5CWUs4dlc5YjRYTHNaMi1kVWx5UWZ6R2ZnU055d20xanM0dVFsQlI4X1ZrQzczYzdyeVFrbFN2WXNPOWhCT0xCX05CeFpUa3BGaFY2Vzc0V1dsajVxSlhsV21KUC1KRlhuS1lPa3pRUHEwNVhjdHFMVjBZdUlGb2E2N2s0aWszS3JZS2Vmd2ZaUVM3Y005dlZOcDNHMF9jNjhRZGstSkwxRkRoeUx6bHFVTWxxOWh0Q1ZB0gHuAUFVX3lxTFBnang3ZzZhVmMydUtMRlp4clZhcW50OGhrU3c5bUM0WXM4eGlrc1Ywd0xiNUVyZWpYeF9PTnJyRTJDa3BhVVhoZXN4R2NZSzRTaU1ka1FXT0tZeGhoT1pienZIR29lUmtITkJjcF9HOVRPUm9wQUpSU0lSU1UyREN2S1ZZZ2N6ZUlPM3FCNlowT1ZWUzd3VFU2RnF5NGhvZ05vazA4WTlwSmxVQkM0QVlHMVFUblFRN2lHeUI2RXNvOGpqTUZqYVRLX2ZDXy1taXBnTW5SQm5PdXhSRU05OWgxMGJweWdteFFOUG1xaUE?oc=5"
+      "title": "[CNN BRASIL] Lula aguarda Republicanos, de Tarcísio, para fechar mapa do centrão na Esplanada",
+      "link": "https://www.cnnbrasil.com.br/politica/lula-aguarda-republicanos-de-tarcisio-para-fechar-mapa-do-centrao-na-esplanada/"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Brasil aceita embaixador dos EUA e países fecham acordo",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
+    },
+    {
+      "title": "[MINAS GERAIS] Previsão do tempo hoje para Sarzedo (MG): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva - G1",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYlhudDc3UGhPbjdvakFNSDhoU1VlQ01MMmMtLXloMTRTVWphZUxYU3lFcGkxQXhhcEhhakp0cFJVeGpOX3hESGQxV1ZVRGlMV3pUNGgzNmoySm9hOS11TERiWjdiRmxNMEFWcWplNVJ1ZHZNeUo4ZUd3U1FyREpTWnNwU3JNRC0wMkVha3l0U2RNSnlUd0FIRGFkSjJyWTJmSHd3bFpRZ2VfeXNmQ0tPdmZmd3pKbUNGUlczS2RoQVNNbUZaU05TVnNiSkdRUG5yUkIwV2hxMW1pLVdtM2g5dVdodXVPbllJRXlWVC1ZSmhuMVhLTFU5Q0szSWJ5YVBZYmNZMWhkYmFXMTdPdW9MaElsaC3SAaMCQVVfeXFMTWRmLVFsOHlJUWVOQkZqVlB5UlhoME1TakY3SXg5VnZPLS1MUC1lY2VHX3h3TEwyTW1jNzdfQzhWamNWM2FscV9vemI1X1prTlhJRGFTUGxQbVpvcUl2SUlYa2wxQUl3TVRSUFZ1VDRhaWtVLWdLcndZUVJkUVdKOXF5Q1I5b2E4emZhY3FNUWhqQ3pJN2h1OEE2MXJJbGhadUVHNjI5NTRfVHAtUG43V3RDMTRwdHFoMlUtaFBHWXl0eU9maEVJN280cWhkaUlyZmFEMXFKbVdaX096cWgzcWJhWGJKdkJMWlpNcjVmMlNQUlFJVmpYWGdEVGxNMjBseTNMUzRxU1FVSWtRc1NCYUtFMFd6eFc0MmlxS1pjcUYtcFM4?oc=5"
+    },
+    {
+      "title": "[CNN BRASIL] Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica",
+      "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/com-richarlison-na-mira-futebol-turco-mantem-apetite-milionario-apos-janela-historica/"
     },
     {
       "title": "[AGÊNCIA BRASIL] Anac amplia presença de fiscais em 19 aeroportos do país",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais"
     },
     {
+      "title": "[AGÊNCIA BRASIL] Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais"
+    },
+    {
+      "title": "[MINAS GERAIS] Fim de ano em Minas Gerais terá calor de até 42°C e pouca chuva - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWlOLVFPVGh1MjdnUm91anpXbk1vdEo1REdibXFyQ3Nmc0duZk4ySzJLbVFFa3VhZVEzbGdXajhmUXJHQWlZQng3R0hHN0w3LU5JcXJraXpCTW5LbWw4RmgwVjdXUy1pSU53UFpLbFA2d1lMdkh2SVlzVy1ER0lOT2tpY2xqUjNLZFdKSlJfQk8yY2xMRU84bnU5QzIwMWtHLXlVNw?oc=5"
+    },
+    {
       "title": "[AGÊNCIA BRASIL] Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio"
+      "title": "[MINAS GERAIS] Previsão do tempo hoje para São Miguel do Anta (MG): Muitas nuvens o dia todo, com aberturas de sol - G1",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRWJrcGk4cWhBQVo2MGFlWmRWNmlPOFR0N1ZMdTBvd2l2elg4SHdMNFhUSlJld1dzR2VGR2VzVlNZeEJUMkJYejBLTldOY3RrRlR4alBzaHdQcVRVdzQ0czVmemxxNUw2SUF0dFdWeEFRUjloWHZHOGhPbmtwSUl0ODU3UF9Ua3J0YTd3MWp6SURiTlQxV1pQYjJta3YtTGdfYldfUEd4bnpRUVBQU3hqUEdoYm5fbk5NeS1PMDdXV0I0UkV0d2g3M2JGUjN2bmd2VGJ4UnRSRmlZWGJHdUUxazlxQ3VBd3JqTlpqU2wwdzdwNXJyNldURjVnNzkwa08yWVVzNnNn0gGUAkFVX3lxTFB0YVpKRHlrRmRPZ0M1WE1kNUFwUVhzLWJsWUlKc1B1RExOQTFNR0Q5cy1kVTFUYTJVTTE3VmxyTW80UktMWmJ0MWM2cnJSWEdhbjE5b25kdHotX3JIRVRsZktIZTNYUHZjNzlmMndlcXptR3Y4V2FqQ2tQS0R2aGkwcTJuZ1NMODMybUdtajlzdWxtZTlYbzk4NUxudFZWV0VoVjVqZi11YmI0MUt2RHdJc2NfMmQ0VXlXVmNvNUxuSi1tZDE5SUZyTjVtY0JKcVlMWUpBV3h2cS1KREZqY3FfcXpXb0hqay1CZHB6T0pEcEVPNGxNd0NEZW9jc3VHcDZVUDZQU3NpMkZDM3dkd1FRTVFLbg?oc=5"
     },
     {
-      "title": "[CNN BRASIL] Rubio anuncia acordo com governo brasileiro sobre agrément para embaixador americano",
-      "link": "https://www.cnnbrasil.com.br/internacional/rubio-anuncia-acordo-com-governo-brasileiro-sobre-agrement-para-embaixador-americano/"
+      "title": "[MINAS GERAIS] Previsão do tempo hoje para Taquaraçu de Minas (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens - G1",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOaV9CSlFUNi10YkNpRDR6dHpTRlhzbHVpeXNBLTdieGVsM3U2Y2V6OUVIT3R5cFRKb0x4eVNMcnJ3TGxEZmtiNFZnVnB1bmdKRXpOT1lhb3FiTzFKUE9haWF1cDlocWlhcE1HTDh6TGlUZ0ZkUnlTWEZnWlgzclM1clhrbEJYVzNhckJUZXdrMU81OU83SUNvS056SGoyVlo3alk0REZoRXRYN0lCZFRhcGRIaGY3Z3pXX21OTEJMblNyWVhzMThOc1pYd0pHOGtWSThLdmhOZ0xDZXZDdEdaVTJ4LU43a2pFdDFNaW0xMW1SS3M0OVN6NEFuOWEzNlpxRGZCUDNTNmZfYjNLRTRMWk9DcDJjcFY4WFRBWW9xWDFfbWtGV0I2a2ZxZTjSAbsCQVVfeXFMUDFIU2pQZDJoOFRzY3Nabjl3OFdWZjlJSGdqaXJmeVZ3TDFWejBtbWpqUV85WDRqQkdWbm0wY0NXZ1Q4S0l2a1FucUt3bEdSM1dOMjk5ejd3R0hNWmU3aHdZeVh3aXZ3MWRxbk5yU2RXYmlqdDJzQUozZ2lYSjhFRTgtbERzdHI1YVNFbUxSYzlqRTM4dURSNTJsc1FVbVpxUjFwaTl0d0NZMHZDTnZLczlkdkdtUmdhZVE5Yl8wU19JT1FzcWVyektaam45Q1hjakVOQUxOeUVYamZIdWkxaVFnS2pab0FyYzNpaXpqak5vTEVKQVBsdVNTWDk3cTZVb1NTLWdVVWcycGpMTWRUdkN4alBwXzRSVDdseUpSejdJZVkxak9ybmhPbzhsQ3ZwNU45UTdST3NuckxR?oc=5"
     },
     {
-      "title": "[CNN BRASIL] Ele comprou móveis em marketplace online na expectativa de decorar a casa, mas recebeu peças em miniaturas e fez filha cair na gargalhada",
-      "link": "https://www.cnnbrasil.com.br/curiosidades/ele-comprou-moveis-em-marketplace-online-na-expectativa-de-decorar-a-casa-mas-recebeu-pecas-em-miniaturas-e-fez-filha-cair-na-gargalhada/"
-    },
-    {
-      "title": "[MINAS GERAIS] Cadela Luna é treinada para atuar em resgates e salvamentos com Bombeiros de Juiz de Fora - G1",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMXhUcFBfZ05sMXFTYmxjMHUyWEQ2b3VtZHA5WVZ4QjhqYl9BeFJLcFZZWUQ5bU9pMk5xSkdUUzlRUmM4MzNVUGVrNlZHNHVQVDdnWmhEZGMybnNxRVdBN2RBcFlfUHZfUU50Mng1S1lEbWE0bGN0R2FqTHZaWEJ1OXpoSkc3SjBXbGwwWkRIM2ZTNkpIQl82MzhOakJaRjJzT3F5c01JbEVFWW1TR0xPNHJzWEpPYWtYUFRDd3VpSlBpT2k3dlBMblJrcEhUc1NFYl9OSldIUlZBLU1naVo5Nk5wMGFZMktsX2FvN21GTlNCdUpQR3lZ0gGGAkFVX3lxTE5DeFdJTXJ0UTg0cEpNa0ZpWlU1bnNsOG94MWxOSFl0YmpwYkhKVF9kNWMzbGZoZ1pFNTIyZW0tc2w5Zl9hLWVtbVoxZE9HSlJIWl9TRTUzT2NCTGhFNlAwSU5WbkVSdUV5S3NiMmRITUVrT0RxczdSaVBrZ0IxQWN4eFljc2pTY1ZhaFFoQWhRaUpMZ2xMTWdlWFpNMXZaZ0U4cDRaT0kyM2pfSVo2bl9zSnRHR09Rc0dhUUFJaDd5a1NVQTJkZUdGLTlfbzNha2g5bEdiUHlzX0lrVy1Ec0hDSEJSMEV0QmRiTzVJVUt6WElneVgyblNuRjZscFRMT1BhdmxrZ3c?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Análise: Crise no STF testa autoridade de Edson Fachin",
-      "link": "https://www.cnnbrasil.com.br/politica/analise-crise-no-stf-testa-autoridade-de-edson-fachin/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Goiás registra primeira morte por Mpox; 26 casos são investigados",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
-    },
-    {
-      "title": "[CNN BRASIL] Trump está avaliando Eisenkot para continuar desgaste contra Irã, diz professor sobre reunião entre líderes",
-      "link": "https://www.cnnbrasil.com.br/internacional/trump-esta-avaliando-eisenkot-para-continuar-desgaste-contra-ira-diz-professor-sobre-reuniao-entre-lideres/"
-    },
-    {
-      "title": "[MINAS GERAIS] Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais - INMET",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaE9MdUw3X1FhXzQwMUJ1OFdEOHo2czZ0Q0pOblVvbE5LU3ozbGw3dXJUM1RQWnVZSjdhSXJZM3Q1VDBWS3ZfTHhHdllLZ1Y3dUJ5ZDFGV3hsMGdsdEhPUmJIOHRreUpnOXV4dzJ5blh2R1dKNHBxSXNfeEozdzFOT2xoblUwM21KRndFSzJsRHQtbWJLYm14aVB2Sk5KeWFWR2p4TnZLQ01NRnJWdTVVRHd4d25tTTVrUTBvMWlkWnJsVGpKYTJzNkdYLXh5OXdRNDV4bzlVeWJlY1Y3Z1YzRl96VUtPVFF5?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] Minas recebe vacina contra Mpox - G1",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmdRMS02Zm1EeEpreWhUaGsyX1VnWDFlRnZ0VUhtYmFESEpTRVdWTDh3VXVNWGhEUlc3S1pDWlV2eWZra0hXWEpyazlVcmNjNGlDVkdlWU5HVjNrX1o2SzhJWjZwdmx0aFhkU0IzM25oeGQtaG9EeFBiYThqa0NuaE9la2Vkb254S0xpU241Ri16RG5uWWdqY9IBpwFBVV95cUxPY1UzdVFXMFc1UWFiUDZJX2hlOWVwQVJBWjhlQjl3TE12Q2prOGQ3aGh3ZTNvTFk4b3FzWGU0Vy1fNkVyT2k5OFpQSlUwZHY3VXNHZER6QVZkYkNXem9yQWVydmk1SlRhSG15eU1fTm1TTTR6SU03ZEpmdlJRZ3lYYjVpdTZ0T01jdVlScGI1SVpFbTVja3E3bkxYdUZHYndVci1FbnVKZw?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Shell e Eneva fecham acordos para explorar petróleo e gás na Venezuela",
-      "link": "https://www.cnnbrasil.com.br/infra/shell-e-eneva-fecham-acordos-para-explorar-petroleo-e-gas-na-venezuela/"
-    },
-    {
-      "title": "[CNN BRASIL] Trump e Eisenkot iniciam negociações e abrem novo capítulo nas relações entre EUA e Israel",
-      "link": "https://www.cnnbrasil.com.br/internacional/trump-e-eisenkot-iniciam-negociacoes-e-abrem-novo-capitulo-nas-relacoes-entre-eua-e-israel/"
-    },
-    {
-      "title": "[CNN BRASIL] Com 53 mortes em cinco anos, Anac reforça medidas de segurança para voos de helicóptero",
-      "link": "https://www.cnnbrasil.com.br/nacional/brasil/com-53-mortes-em-cinco-anos-anac-reforca-medidas-de-seguranca-para-voos-de-helicoptero/"
+      "title": "[CNN BRASIL] Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa",
+      "link": "https://www.cnnbrasil.com.br/nacional/brasil/comeca-hoje-a-nova-onda-de-calor-sufocante-com-ate-7c-acima-da-media-que-vai-varrer-o-natal-e-virar-o-ano-no-brasil-veja-mapa/"
     },
     {
       "title": "[AGÊNCIA BRASIL] BC comunica exposição de dados de 471 mil chaves Pix",
@@ -87,40 +99,28 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNajJLZjlDXzd2MnZrTHFRY3pPWXZWQ2c1R19Xa0xHUEJOYlYxX3B6VFNCckR0eUFxV0JXblAxVFdXZlJ1VGhQakgyUEVPa2VNOXNYNmp1bGhCWWhTeHR3Q2ppaGtzclBSakZMWDBWdXBQaDk0b1VPLTZSUnA0ZUxEYXFsR0J0bTZyOWxub3lPUnV5cUE5ZnV5RQ?oc=5"
     },
     {
-      "title": "[MINAS GERAIS] Após mortes e desabamentos, Minas Gerais segue sob alerta de chuva e granizo - Notícias Agrícolas",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0dNRU9SZGdXRllmVm1KY29hVFlrak1uRm41eFplM3o0N1ExYlVveERZeVRXXzBDNk41MnpmVGREMEU4eWRZUUFBXzhONWVPRVBOblNaTTJOM1ZfclpLOGJ1eF85ZkRGVmdvTUM5NTdGR1dWYWd1SG1vU0NDOERXakxDNUFiTmdJZll0SkhGUmFYREtlSy1NSFJ6dk83dU4ybTc5XzBYaVdZQ0JyeGVQU242andXd0JuRkVHMF8zUWFSdW83bVN1S1REeTFDNWlZWG85LVdDeHZNLV90RERleNIB5gFBVV95cUxOd3gyVmhqVktHTS1hOTNUZHNrbkF5N0dZYUdiNmNMQlA3TjZsc005eGFSNDdKWXBKeUs1TmFjcmhmbEU5QjY1WW1JTVVyaGdkUWtINzJ0amR0SVR1OXE2UDJ4amVRUDVfV21wai1KUC1LNXdKUUFBaVhWMjZ0d1VVbUh3WEc0RXRSQmFhMjk2UGRJZVZJZHd6WjU5ZXBfXzJYcVNKUDd2OVVMTG94bkh4OWJ4ZXRWaGk2cmtOdkpycnh3UTdkNmRzQXVhSk9VMVJLcEZXSVpUdm9OTWlJTzhvV09QWTdiZw?oc=5"
+      "title": "[CNN BRASIL] Morte de Clint Eastwood, aos 96 anos, provoca comoção em Hollywood",
+      "link": "https://www.cnnbrasil.com.br/pop/celebridades/morte-de-clint-eastwood-aos-96-anos-provoca-comocao-em-hollywood/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos"
+      "title": "[AGÊNCIA BRASIL] Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
     },
     {
-      "title": "[MINAS GERAIS] Previsão do tempo hoje para São José do Jacuri (MG): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens - G1",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQMHJyVElaMk9sekZnS3FpV194aFg1WTNiYUtid1JpMFNROG1EWFRvOXRpV19ja1RrN01HODg3cWI0T3NhLS1JLVRwZlBwTk1yTXdXbDZ5dE92bm1aS3FzWlAySkthbU8zR0ZXS0hFUldQb2sxT1BqSW04X1U2QlUzdDlDZjFnRTJ6bGIwUWJvSU03a215WmllRzI1cV9oYXlQZlZtVTFfd3lxYU9GX0pucnM3YWtJUzkwUVVNcXh3M3hzdnJwdUt0aVl1RFdlV25FZ0wzSlBUdGNNZGJPRU1ja29UQ1hKOEJzbk1ETTRSN0NMdGtLcFVTU2RDbzR2b1dXSV9xV2UwSzZONnVlS1pkOXVtV0JBcklYVzJuQU5fUXAwekU2RUlVYl9TME10WEFWaFFoZ3hR0gHEAkFVX3lxTFB2TENUQ2Z4c1luaG5GeXZmTFU4RTQwY2txZ3VDX0Npa0FBNG51dTNiY2MtQnF5aE5YQ1JELWMwZFNuVUVLbnZvNF80eHhmdUtpZ3BNN1pwQ2tmMUdYbXhyN0VrX0Jrd1QxYVIxZnp2aGplX1R0WEpnVEpkUXlBdVJFdW1hWjhtQ1czb3VOMC14MW1KdWU2ZmxuZXRhbFA0bmxaOU50eG1NbTNpNk1Rc0dmdXhqcFFyY09tTU5UcDNXUTJmSWJKUXpIQ1dkVzltRkIwX1hGNVNIQzJaNk9BMktFWks2RTF4TnU1enFocU5tYWd6eVZGSDR5eWNzSkE1b3JxdWZpTWl3MDdOZGw0WHk2ajNVRDc3d19FekQ1SUtKSkhGanAtYWs5RmYydG1hR0taUmk2SGZRMzI3Z1JBZzQzRHJ6Sg?oc=5"
+      "title": "[CNN BRASIL] CLDF analisa hoje (23) projeto que autoriza criação de estatal para socorrer o BRB",
+      "link": "https://www.cnnbrasil.com.br/politica/cldf-analisa-hoje-23-projeto-que-autoriza-criacao-de-estatal-para-socorrer-o-brb/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Policiais são denunciados por obstruir câmeras na Operação Contenção",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao"
+      "title": "[CNN BRASIL] Água volta a subir no Jardim Pantanal, bairro já afetado por alagamentos; veja previsão para São Paulo",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/agua-volta-a-subir-no-jardim-pantanal-bairro-ja-afetado-por-alagamentos-veja-previsao-para-sao-paulo/"
     },
     {
-      "title": "[CNN BRASIL] Acordo sobre embaixadores abre caminho para retomada de negociações com EUA, diz Itamaraty",
-      "link": "https://www.cnnbrasil.com.br/internacional/acordo-sobre-embaixadores-abre-caminho-para-retomada-de-negociacoes-com-eua-diz-itamaraty/"
+      "title": "[MINAS GERAIS] Previsão do tempo hoje para São José do Goiabal (MG): Muitas nuvens o dia todo, com aberturas de sol - G1",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPLWxTbmlwdllGMWlQR19HeDM4TEhPLVh1amJLSU9LMkhQYmV4aVE4eWE0aUZfcmg5V0ZRcXpaMUxfTmpoeU1GSWZUMlVrakR2b0V2RFNJdEhlbURFQTRZeFN6MXRSZ0VDcDdJZ1BCclhreXg3N05LX1lDTUtCTnRhS2VHN05CZ0hUQ3JVend3TVgxd2ZmVUFrN19yeWNrYkRkbGN2aE5wSHJvbVZFLVNtaHM0WGZMNWxqeWJUSDVTcTh0aUhPRDF0Y1RGTmNHTWpaNGZWdGExS1B4Y0lkYlZtWG9HM1o2X1dwckV6X2xLUTlRczZyaHNZTmpabDhJSnpLd3l2WC1HUdIBlgJBVV95cUxNT08zc2NRdGFJUENuMzBHQlB6d1NGMjdYTmZSZlUzRUxVdnN3eEYxY2dNeE15UHlqY0pMS3JFUlpSRGxwUU1xanJ2d2JHMGUwS0pieWtwVmJsWEhaaXFZYkY4RXlvNFVxdzRUZUVVRVhwYVRpWjZPZ09CMklGUVJuUDVxTnY3YzJfSk9pZkJLVlFKNlJXU1pZZks5Z0RkSUQ0X2JTYThsb2ZsZm9mYXpCbDhRLTEycGdJZXN4cVM0SzV5b2Z5ZDFWOHlOSWxoN2pnRTc1S3N6YzlCUzNWWWRhR3lDdktWNGhSOWlsVUFGQjJrdTZGZWdRWkZRclNnSlltYmNpMjVkR2V2dk1WbjBfT0RqMEpvZw?oc=5"
     },
     {
-      "title": "[MINAS GERAIS] Dois homens são presos com arma e 230 munições na LMG-677 - G1",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGhieHhlUTRPekpNMG1ZSEYtejg1WE1ZNE92dWptQW41cU5xR1hBQkUxZ3JjclFjSDZFamFDOXl5UF9VSC1PczRydDJrc3NKbXNHUTAzbnU3b19mcFhoSHNUV2N3YjVqeTh4bG8xRzhBN0Y2cUdlcFEtRHJ5eTdEaTF1cHdwb1JqQ3MxbkF3Ul8zel9UTXV0dTUybmNtN19NbGRJaDdLY0tPY1VzdTZvXzZZZDdxeGs4V0Rr0gHKAUFVX3lxTE96Vlp3WnJpUmttaVBRV0Jya1lEaXA4NnM4Y1o0ajFsRnNHZ0lTY25hbWJ6X1Y5UzV4VGsyMzRUb1Z4WTJtcWdVVlRXcUREMmhILWtiRS0zcjRXLXh4MHd1SUpTenR2azVtVjJwX1VUSFlZeDloQ3c1ZmFhTklGa0pzOWlVZjdDVXBXUklabHRFZlZzZGpGVzVwek90TTVOeVhlbjVWUHhaVWFTYmQzVmVpNWI0N29NYWNVMWt6Mnp0NlJrYVA4M3dIeXc?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Governo não encontra novas manchas de óleo no mar do Nordeste",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste"
-    },
-    {
-      "title": "[MINAS GERAIS] Controladoria-Geral e Advocacia-Geral recuperam R$ 222,8 milhões aos cofres públicos em acordo de leniência celebrado com a Accenture do Brasil LTDA - Agência Minas",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOai0xWmNndmpxdk9sUlFyZnRlVDUxaXJlY2xtT2Vmc0t5aVFtNXp4RW90TmRfU0FPeVctR2VLQTh3VjZTRG5zQ1Q5T0dlcC1aUkh4RmZodFlCSjI5QWdnemdPOFVrMlF3eXNvWlYwY0FDVXFnRWVnQkxQbC1FNWctU25fZ1Y5WURSWUNBY1VnLTYxTVR6OGJwaDdaak85cElfNnBRQmttTUw1cTVFTFZQb0ItR2VYbGtvNnZMSnJ2eXVBSWlvX1JOdTZaNF9TRmMyQVhzZFFNUzlRZDFTWG40aVFZZ0xmdDQtNWNqU0ZSWEh0RzYxVlU5NWtZOFg0aGszVHluSmJWT21wRlN0Y21yUzM5c1VwU2Zp?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Lazio vence Inter de Milão em pleno San Siro e conquista a Supercopa da Itália pela sexta vez",
-      "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/lazio-vence-inter-de-milao-em-pleno-san-siro-e-conquista-a-supercopa-da-italia-pela-sexta-vez/"
+      "title": "[CNN BRASIL] Deputado apresenta projetos para incluir diesel coprocessado e biocombustível na navegação marítima",
+      "link": "https://www.cnnbrasil.com.br/agro/deputado-apresenta-projetos-para-incluir-diesel-coprocessado-e-biocombustivel-na-navegacao-maritima/"
     }
   ]
 }
