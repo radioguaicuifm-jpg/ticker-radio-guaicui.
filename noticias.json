@@ -1,126 +1,126 @@
 {
   "source": "Radio Guaicui - Noticias",
-  "updated_at": "2026-12-24T20:28:31.910174+00:00",
+  "updated_at": "2026-12-25T00:36:34.702519+00:00",
   "items": [
     {
-      "title": "[CNN BRASIL] ONS prevê alta de 8,1% na demanda por energia do sistema interligado em janeiro",
-      "link": "https://www.cnnbrasil.com.br/infra/ons-preve-alta-de-81-na-demanda-por-energia-do-sistema-interligado-em-janeiro/"
+      "title": "[AGÊNCIA BRASIL] Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026"
-    },
-    {
-      "title": "[CNN BRASIL] Lava Jato, “mira enviesada” e crise com a PF: os recados de Gonet ao pedir saída de André Mendonça do caso Master",
-      "link": "https://www.cnnbrasil.com.br/politica/lava-jato-mira-enviesada-e-crise-com-a-pf-os-recados-de-gonet-ao-pedir-saida-de-andre-mendonca-do-caso-master/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Governo publica decreto que regulamenta salário-paternidade",
-      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-publica-decreto-que-regulamenta-salario-paternidade"
-    },
-    {
-      "title": "[CNN BRASIL] Ex-Flamengo celebra última quimioterapia em tratamento contra o câncer: “Fé inabalável”",
-      "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/ex-flamengo-celebra-ultima-quimioterapia-em-tratamento-contra-o-cancer-fe-inabalavel/"
-    },
-    {
-      "title": "[MINAS GERAIS] Cleitinho anuncia liberação de quase R$ 19 bilhões do governo federal para Minas Gerais - CBN",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTcyak5RR0QzUXpVNE0xMG5CWThrWkNIRUlNRkNkVVBQOTBtNnBJSUFRVExCeFp5YktUSHEza1ZmQWVKRzR1WS1xNUdVcVRiUU02SXo1Uk5JeFU2N2J5dUp1UWFIenJob3RNVGtPckZpS0lEZDVXZ1ZPRzIxNm85QzNhUFVTX2dlTl9Ta3M5M0lpdm9uTjhmbzVLNmhCcXI3bFlray1xQzNXYW1NZlhIaGhLbkJZRS1uRy1KX0NkeVNTYjNUeUxIcllmM2JBSHdtR3JXWVdVTlhHZ9IB6AFBVV95cUxOSDJlSXhJeU5kMmNPTzJBTjF1X3NvSG5Ha2xjQnliSGNMaERaXzhzNFhaUS0ta2F4RURRcy1DRUlqZkY1V3ozTkVxb3l5MUIzNnBxd0NNMmp4eGI4enFockFTWGhaWmZpNjl0MDZubFpvdTJidks3Mlc0MGZtcTVLNTNpTDFueVhqei1vaUdNLWhUYVd3dERxcHU5Z2hBWERWeGk2RldFaldXNURZV0loTnNodmFkMFRhcjREb1lpQWJIYXptOHBVaVZzQTBMSjdrQkhoeHVzTmZYZ0NYNGFXd2VycEpDVmVJ?oc=5"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo"
-    },
-    {
-      "title": "[CNN BRASIL] Astronautas enfrentam tensão e dificuldades com conector emperrado durante caminhada espacial para solucionar problema térmico",
-      "link": "https://www.cnnbrasil.com.br/ciencia/astronautas-enfrentam-tensao-e-dificuldades-com-conector-emperrado-durante-caminhada-espacial-para-solucionar-problema-termico/"
-    },
-    {
-      "title": "[CNN BRASIL] Novo remédio que trata e previne enxaqueca chega ao Brasil no início de 2027",
-      "link": "https://www.cnnbrasil.com.br/saude/novo-remedio-que-trata-e-previne-enxaqueca-chega-ao-brasil-no-inicio-de-2027/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Governo brasileiro repudia declarações dos EUA contra Cuba",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba"
-    },
-    {
-      "title": "[MINAS GERAIS] Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG - Poder360",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTlGSkhObC1sZEJoOEdlZ3UwYnJlbmpPdWExMzNyb0FiQzRlSGo3LUFKSGVYeE1vN3VWYmV4cEVyeElpWVlYWHZsb2VkUmszX1VEM2ptdWVMSGJyLXladm9HMFVoeDhoc3VsbzJ0SnVuZG5lSFA3cndteVVxbTN0U0hESFNqdzllYWtoT3U4azl1TkFnbjR5YkpBN3ZEcjdBNldmeXVHTDN3UGhGTzNR?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Governo do MS aciona Força Nacional do SUS após chuvas matarem 2 e deixarem quase 1 mil fora de casa",
-      "link": "https://www.cnnbrasil.com.br/nacional/centro-oeste/ms/governo-do-ms-aciona-forca-nacional-do-sus-apos-chuvas-matarem-2-e-deixarem-quase-1-mil-fora-de-casa/"
-    },
-    {
-      "title": "[MINAS GERAIS] Homem é esfaqueado ao tentar defender mulher de agressão do próprio companheiro em MG - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUFZ4VVdQTGloUGdUdXBNYzlOanNKaDRXZjNqdGkteDBCQUVZRGdwREVGckZvdEptMVRMR1ctS0tqRW82dFJhaklsbUZMV2dpZmxRdnpiX0hwT1JlVmlXSzhrUDR5djRVWExQVkVwdGhFUUJvWTRmbXJXU0dXNWs3UWtidnpxQXBiWGpqSzV0VGVVMl9wSXlVRVF5NU0xc0NBalByQnpTQzlhVE5fTVpIWmtkaFVWQkIwb0tnZk5KYWpSWHBNSjBnYmRseGxkY2RSTm5UWDlnSlNwMWctSDNDZUctNmFzTFnSAfYBQVVfeXFMTnRKOXU2bEg3T0NSbHVESGlFOWVvUXVrbTE1ZGo1Y3dOaVVHNm5ZRXZhbzNJdDhFeGpaMVZRVndjb3NVd29nZ3c3bWViQmxmN1NUdnMtVUM4eXd4UzJ2RGcwZmxPQXFPTkl3dVBQa0JhUklkSUozOFl3bnd6SHJwUHNYX1BRbjBVZ0hlZ01vVkoyaFJSZE9yX0pBdFUxak5lTUkxUW9Hcy03cjM2S3FXaXBxNFEyeWc0bnVnT1d4cTZSX044bHFaUWJSX0RiclctUzR1cm1veFBFeVJ2dzlsek01YWNGb2M0ampJRC00bkFBMW9SaERn?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] Cleitinho fecha acordo com AGU e Minas pode ter \"alívio\" de R$ 20 bilhões - SBT News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWlIQnBMX1RYWVYyaXo2UXdsVUZHLVVRTE5FakZuQ3IwYURja1dqMExnZ2xxZjh6UVRwQWVaVUduU0U0b29sV3JwQzhoMUNPM2RSdGdiaUREdENCaTBWMldrbDRlQ00tOU1fSXlsenhmUm84Qk9ia19saTJqZTFJdXJWSDlwV0FHd3hsQkV6TEpFa0NHb05HQS1mX2w5dW5RWDkzZ01mRWlCeWhQVHJlQVFSRVZHeDFmdlJWZmEtTQ?oc=5"
-    },
-    {
-      "title": "[MINAS GERAIS] Previsão do tempo hoje para Itamarati de Minas (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens - G1",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPYjZXWTl1ME4tazBocVpVRlpQNV9teXE4OUpacEdITE8wdWZGUVJ5djdGU1pYZG1wNWNseFYzeFNYaGJwM3ZKdm9tUXdFYXFtV01oc2FlbXlyblFEbzRqM2ZKdV9qNE52YndPWTBZbW1RR3pvVkJ6LU5ESmM3djNITlhSWUVPdHR4V2h4blRoVTlVdHVmQTlRU3FTRnlsaGJBZzUwaGlmUTh6VVlOU1FvcUsyQ3JGOXo5V1FyS2M0VjhfdmpTdEhQalFOQ0ZBYTdqeWNuaERONEpETkZuUG9vV3VfZVh3dXd4UHBRMkpaU1dUdTZtSzBfNHp1dWl2OXQyREhoUXAzQUo2WWJmdmF5a0tHekxMR2dOR05vZ1R4djEtZzEwenRLWDNtRm_SAbsCQVVfeXFMTjRsOGFfdVVzcUI4SEpwMmNkRFlnbjBHUXc1RlhCdGpPdUxpRnNYTVE2bXBVZkhMLUNzWHk5M2pNLUdLMFF2Y2JCa29RQS1LUVdORTl3OUtXeF9XMFpIQzF5d0RoRENVTENOWEdXWUwzQmJBSzB0eGtwaHJBb0MyekcyZUFWYWxkbENhMnFtOG5uaE85SGdPVG1DeWRSaEJ3d0tkZWNEM2hVTmRNaXJfdGtXYk9tU2F5VWNPcFE1T2ZSWWpOQTgtNGVZMjcyR05JdlhCVm1XRklsQng1S0FNcG5URllHYzNuVU85SVdkZ0Z5UDU5MEVXVHRLemdjOFNISGdhV0JsWkJOcnlkMVVYNkhTQ2dwSG8tOUNMNldPRUJvQ2x6VmxKV0stcDZ6dFlmNW9GeF81eHpXS1RN?oc=5"
-    },
-    {
-      "title": "[CNN BRASIL] Astronautas realizam caminhada espacial na véspera de Natal, dias após falha crítica em um sistema da ISS",
-      "link": "https://www.cnnbrasil.com.br/ciencia/astronautas-realizam-caminhada-espacial-na-vespera-de-natal-dias-apos-falha-critica-em-um-sistema-da-iss/"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Justiça decreta prisão de responsável por obra ao lado de desabamento",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/justica-decreta-prisao-de-responsavel-por-obra-ao-lado-de-desabamento"
-    },
-    {
-      "title": "[AGÊNCIA BRASIL] Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada"
-    },
-    {
-      "title": "[CNN BRASIL] Notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação; entenda a proposta",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-entenda-a-proposta/"
-    },
-    {
-      "title": "[MINAS GERAIS] Mudanças climáticas preocupam produtores de café de Minas Gerais - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNXzFta09faW9PRDQxUzVNcTFVRnU4N3BqN3hYR0ZPWm43ZjllNjFDVV9Kb2s5cXdUMk5vWkcxNUFGYXZ3eDRFNmxIaHlGaHA4SmwyQUxidjZqT012dXVOblNMNF9wZ3F4eXc3Ymlsbk1Zb1cwSEVBMTBPU3hLSmxFT09BN2szNE52LTdrYnFuU0QyOFdGbEVvSk50M3NseFNnaUpqa2JUM1dKbkxHNlFRcUdnWU5oV19tZmtWOTNJOHRWTTlRVHBoWENkTVVsQUZtNTN5ME5R?oc=5"
+      "title": "[CNN BRASIL] Trump diz que Rubio conversa com Cuba e descreve país como “muito enfraquecido”",
+      "link": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-rubio-conversa-com-cuba-e-descreve-pais-como-muito-enfraquecido/"
     },
     {
       "title": "[MINAS GERAIS] Mais de 810 cidades de MG estão sob alerta vermelho de onda de calor; Defesa Civil de BH emite aviso de baixa umidade - G1",
       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOQVdCMm5rS05fWDVOUk5wZll5TFd5a3Y2YWNiRUJPVXNxOW5fRTl3WHVzaENlbHhzNjVjRG0xMVI4ZGxkdTd1SXhUTmt5MWxyNnh4aG9JVEFyMTVmVU5ZSmdGbzd3TEprSDJtQTc5SGRkaGJnOVpRNkIxU2J6SlBraUllYXYyMk5oR1VqQXF4YUlxZmFpeXk3ZU1DaGlVdi1JYXhTVWd3bXZFRnh5cEhMNTVCU3JVbU01bndHam9FSF9BdG1wZHdzaFdTell1djJGbVdqWWtIdmlZQW5GNWJLcUh0TnNNalVDZjd2aXgtVjYwMnVlT1NQTklGUW5YVVM4cVdLZTZzZXFZQdIBmAJBVV95cUxQaTZMQUtZaUdFd09aWG9WcjQ0UlRPU1ROSzZxcHJQMHFOeFFHbkt4UzduSE9ubW8zQmg0OTl0aGFYRXR3dVA2ckNKMHNUbTJ0Rzd4YnFPVE12U1RGSGd6dWZnaFVHV2c0akFsdFh5UDZnSmVvT2ZfZGhsWFRKWnBoZlJaa1J0MjU0ZkxKa1IxRWVhYmFKRFFoR3cyalZ6SFNwX3FWVHdXczJPVmQza1Q4WE5URmpaTG9aVkFzR2FFQm1kV0UtMHVjRENpZGVKcDJGdFlacUxuT2NablFuTTg2Nm9fM1JYVEhKVHMyOVpsRDhGdFo0T3ZyYjF3NkFONnMydUhkUkowdWltbmFJVFRpQTlTaTFiaGJm?oc=5"
     },
     {
+      "title": "[CNN BRASIL] Trump evita dizer se busca mudança de regime em Cuba",
+      "link": "https://www.cnnbrasil.com.br/internacional/trump-evita-dizer-se-busca-mudanca-de-regime-em-cuba/"
+    },
+    {
+      "title": "[MINAS GERAIS] Acidente entre três veículos deixa dois mortos em MG - G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWJ0WFhkN1EzM1BVUUIwLUxaZm95MHgzbGM2TTJNeVkybVVOclozb0VjUUhXdFVpRWdZNkRraGkxOGFWMFc5Q2ZGZkJkWWllODhrX244UE1pQ3kzNHI1ZEhPS2pDbG9iWUdaeWM3cy1ZazNvMV8xRXhUaVZCNHJwcnZ0bVBlbDQtQlJpeTcyVnlpX3VnVzc0NXFJekpCQjVJazMxZG1pSGZ3WEN4WG9nVGpQLWgzYXFsZ2Zv0gHKAUFVX3lxTE5ILWZDNTRDT3FHamlreGF4Vm9RUWZMdFMzQXlDV0ZpNFhVYUUyQjRVUE4wTWMya0QzRlZJUEoyVkxLamZQckU4R0dMblN5R0hIUWdKemNIUWpNM0dnMERUdEM5WndBR1lrYmdSQlZVNnZwOTI5X0dBemxOb1RzWnR6Q2N5dnNNZldRZmtmN0I4WFYwME9iOGd5aWdQODdibXdqUnVKMUtMMnFxa2ZseEwxOS1nSGFXazJ0SFVuRUdNaGF5blFTUFZTcUE?oc=5"
+    },
+    {
       "title": "[MINAS GERAIS] Onda de calor atinge Minas Gerais na véspera de Natal; máxima pode chegar a 38 °C - Rádio Itatiaia",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkVza21aSHgzd1JwZFBrTjZfSDFXRjRQU1d4eXZ3aHFkbU5UYlJUblZfTGRsX1NvVVFZXzU0ZXNMRVQzZ0tfLXNVVFhVUHA0TW12TzJoeGEtVjA4M01zNkx6Q3c1VWtaMGxoQ3cxd3NabmZJVl81eElSWFRTdEt2NjVNUUh6THhRakpaR0RFZkw1d2J5ZDNETWtDUmE3bmpFRjBZcWpPWWhEWTlKZWl4SUxIUndhcVZYWVk5b1l1SHZxY3J0?oc=5"
     },
     {
-      "title": "[CNN BRASIL] À frente de nova pasta, Miriam Belchior promete trabalhar por país mais “desenvolvido, soberano e justo”",
-      "link": "https://www.cnnbrasil.com.br/politica/a-frente-de-nova-pasta-miriam-belchior-promete-trabalhar-por-pais-mais-desenvolvido-soberano-e-justo/"
+      "title": "[AGÊNCIA BRASIL] Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas"
     },
     {
-      "title": "[MINAS GERAIS] Onda de calor: 96% das cidades de MG estão sob alerta vermelho - Metrópoles",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVVGSDd5ZWdqU1d6RFdiZmVGU3Y4NDBmUGlScFBrZlFwVDZxd0ZidWlkZHB4S1BaeURjN0tHVTE2eTJDQ1RkejRsLWxxcWMyR1hEMW5DMHh0UkEtcjU4a2hXLV9QYm5NaG5lV0hlZkt1NmZ0bVRvMTUtLWI1OG8teE1DaEtxSEw2Q0VzS09VNkJqdEZycURRd1B0Ml9CQnNpX3c?oc=5"
+      "title": "[CNN BRASIL] A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo",
+      "link": "https://www.cnnbrasil.com.br/ciencia/a-inteligencia-artificial-ajudou-a-descobrir-um-mundo-oculto-em-nosso-sistema-solar-e-isso-pode-ser-apenas-o-comeco/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado"
+      "title": "[CNN BRASIL] Lula cita aumento nas vagas de trabalho e projeta desafio de “melhorar a qualidade do emprego”",
+      "link": "https://www.cnnbrasil.com.br/politica/lula-cita-aumento-nas-vagas-de-trabalho-e-projeta-desafio-de-melhorar-a-qualidade-do-emprego/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] PRF intensifica fiscalização nas rodovias que cortam o Rio",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio"
+      "title": "[AGÊNCIA BRASIL] Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo"
     },
     {
       "title": "[AGÊNCIA BRASIL] Ondas de calor são desastres silenciosos, alerta pesquisadora",
       "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora"
     },
     {
-      "title": "[MINAS GERAIS] BH retoma vacinação contra mpox para grupos prioritários na segunda-feira; veja cronograma - G1",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWRyemJGdmxyNFkyWmVfVTlPS284Ym5ubzgxbHNOTkg5SUFSamMycjUteWQ1ZGtkbXZQeFhsRXg3Wi1HeFJaWk9VNkYyaTBNZzN6ajc5Vnk0R0dZbnQ1U1U4SDMwd09ZN1BiRjJHNXBCRXRyQklLR2c3bDR0S1hzUnVvYzYwQTVKVGpSZlMwRGtRUU44Y0pQWDVJU2g2Y0cxcjVfV1NKV09tNDV4eEdkcDFrT0hocnp6WmtoUnpGN0laU3FKelR2RmNQcTZVd2lMbHVELUdJNHREakRoR1UwRjNCQmJxd9IB9AFBVV95cUxORHI4Sk5HM29TSVBPV2lMQXZNTlZvV0VmTFFOd2lrZ2xUQWNuWkFBamEyREMwUUc4czBXZTZnUk4zTkNxRWNzd2MtcG5qVy1NeTV3WVVlSEJZLV9IbXBFTmQxUUJRNVVNQnlzeExjWW16YUFPTlUwbWg5ZDdRdnctZjB4c2JMQUNaaU1BUGFWenlVSWJnYjFoWUR5dC13VDdPZjNKSGVnOXo0cW9fR1dXYXloTUctV1EtVUFKaThqQWxXelVReHVQeEdUYm5FQTFLSUgtQktUU1BkYVZQZHNVOEJwVHRvZEJiQ1o4UW15MUJjZjBw?oc=5"
+      "title": "[MINAS GERAIS] Fim de ano em Minas Gerais terá calor de até 42°C e pouca chuva - Metrópoles",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWlOLVFPVGh1MjdnUm91anpXbk1vdEo1REdibXFyQ3Nmc0duZk4ySzJLbVFFa3VhZVEzbGdXajhmUXJHQWlZQng3R0hHN0w3LU5JcXJraXpCTW5LbWw4RmgwVjdXUy1pSU53UFpLbFA2d1lMdkh2SVlzVy1ER0lOT2tpY2xqUjNLZFdKSlJfQk8yY2xMRU84bnU5QzIwMWtHLXlVNw?oc=5"
     },
     {
-      "title": "[CNN BRASIL] “Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
-      "link": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/"
+      "title": "[CNN BRASIL] As previsões pouco otimistas do JPMorgan para a economia brasileira em 2027",
+      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/as-previsoes-pouco-otimistas-do-jpmorgan-para-a-economia-brasileira-em-2027/"
     },
     {
-      "title": "[AGÊNCIA BRASIL] Defeso do caranguejo-uçá já está em vigor em dez estados",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0"
+      "title": "[MINAS GERAIS] Cleitinho agradece a Lula por acordo para reduzir dívida de MG - Congresso em Foco",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRG5IU2N0ZmJCVmhYN1JFRTgxVmNjQWRidEE0MEN0RFdiRHotRTdybVZheTFwT2RZbzB0QkJtbnZTVXpidkdiaVZYV1QtdjdRNlRoSEpxU1VvbjExbmctUUFaSlBxTlo4dlg3bHVKM1R1UEtfblhubzJLYTlvdWhQS0RkZ2JtZFJvZ0laM1Fnb1hId0R3NTkzUFV5WHRfMmNoNEZBeXVLTUVLNDJoWUlJWVpB?oc=5"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] PGR pede que Fachin reassuma relatoria do caso Master",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
+    },
+    {
+      "title": "[MINAS GERAIS] Cleitinho anuncia liberação de quase R$ 19 bilhões do governo federal para Minas Gerais - CBN",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTcyak5RR0QzUXpVNE0xMG5CWThrWkNIRUlNRkNkVVBQOTBtNnBJSUFRVExCeFp5YktUSHEza1ZmQWVKRzR1WS1xNUdVcVRiUU02SXo1Uk5JeFU2N2J5dUp1UWFIenJob3RNVGtPckZpS0lEZDVXZ1ZPRzIxNm85QzNhUFVTX2dlTl9Ta3M5M0lpdm9uTjhmbzVLNmhCcXI3bFlray1xQzNXYW1NZlhIaGhLbkJZRS1uRy1KX0NkeVNTYjNUeUxIcllmM2JBSHdtR3JXWVdVTlhHZ9IB6AFBVV95cUxOSDJlSXhJeU5kMmNPTzJBTjF1X3NvSG5Ha2xjQnliSGNMaERaXzhzNFhaUS0ta2F4RURRcy1DRUlqZkY1V3ozTkVxb3l5MUIzNnBxd0NNMmp4eGI4enFockFTWGhaWmZpNjl0MDZubFpvdTJidks3Mlc0MGZtcTVLNTNpTDFueVhqei1vaUdNLWhUYVd3dERxcHU5Z2hBWERWeGk2RldFaldXNURZV0loTnNodmFkMFRhcjREb1lpQWJIYXptOHBVaVZzQTBMSjdrQkhoeHVzTmZYZ0NYNGFXd2VycEpDVmVJ?oc=5"
+    },
+    {
+      "title": "[CNN BRASIL] Lula promete tarifa zero no transporte público aos fins de semana em 2027",
+      "link": "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Mais 57 condenados pelos atos golpistas têm pena reduzida",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida"
+    },
+    {
+      "title": "[CNN BRASIL] Dançarina sofre convulsão durante apresentação de Natal em jogo da NBA",
+      "link": "https://www.cnnbrasil.com.br/esportes/basquete/dancarina-sofre-convulsao-durante-apresentacao-de-natal-em-jogo-da-nba/"
+    },
+    {
+      "title": "[MINAS GERAIS] Governo reconhece situação de emergência em cidades de Minas Gerais e São Paulo - O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzNiQXN6UXZ1UzZQOUEzYUE4RW9BcnUxUlBnWnB5VERZdFh0VEtuYkk4TEZXZndHYVZJaXhiTW9od0d6LW05YUpEU2F4RUwybFVpV2luemlNSDZ5SDk0TjNRRkRocWdJZUFZaUJBYi0yNjNLVF80NHh5S0prYUNzMDNrLXFDMUhpRjlqdlFVYTdtSE9ubUtWdXYzQ0FMelZRbGxmOGdIMzkzODA3UGJZVlNvekZBSm5NU2RLSUVLT1NscjQ?oc=5"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada"
+    },
+    {
+      "title": "[MINAS GERAIS] Termômetros em BH chegam a 35,3ºC - G1",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWlVRTRGb0xuUFY3VlFOazN0NWRoN2M1UmFfdWFlRkx5LWcyX2pLM3Q5SXN2ZWEyaDc1RUlRMzJVWlJlTm16ajBBUXBSSlQ2eWVPaU9vLXZGVGh2Rno2cGtqWTE0R0RKbF9tV29ZZ01WZEtGaWpjVi1XOXg1dmp3ZHdmX01sNW41VzhMVHE0eTBhTnRWZWhfMFdn0gGoAUFVX3lxTE00Z3ZsenBDREhkU0paZms2NU1JcVc0TmpfWTJObXc4d1A1ZnZPUHdxRXhyUWNHQVBYdDk1cXlISFBWcWdDSnRXNmdzMEJMWjhiMWNEWWdKZEdRTE1SSGFaMWNqNEpua1pJcmxzUEdlRWozMXltaGtFSGl5SVhkM3J4OVZuZ2VKY1JhWlh3WGwtWWhUSHJZTFhtTVQ0T0N5NWl3RU1pVXpCeA?oc=5"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Santarém volta a registrar fumaça e baixa qualidade do ar",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar"
+    },
+    {
+      "title": "[CNN BRASIL] Calor nível 5 no Rio: Concessionária pede uso consciente de energia e aponta ligações clandestinas como risco à rede",
+      "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/calor-nivel-5-no-rio-concessionaria-pede-uso-consciente-de-energia-e-aponta-ligacoes-clandestinas-como-risco-a-rede/"
+    },
+    {
+      "title": "[MINAS GERAIS] Cleitinho e AGU anunciam acordo de R$ 19 bi para aliviar dívida de MG - Poder360",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZTlGSkhObC1sZEJoOEdlZ3UwYnJlbmpPdWExMzNyb0FiQzRlSGo3LUFKSGVYeE1vN3VWYmV4cEVyeElpWVlYWHZsb2VkUmszX1VEM2ptdWVMSGJyLXladm9HMFVoeDhoc3VsbzJ0SnVuZG5lSFA3cndteVVxbTN0U0hESFNqdzllYWtoT3U4azl1TkFnbjR5YkpBN3ZEcjdBNldmeXVHTDN3UGhGTzNR?oc=5"
+    },
+    {
+      "title": "[AGÊNCIA BRASIL] Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c"
+    },
+    {
+      "title": "[CNN BRASIL] Equipes de resgate usam caiaque para resgatar moradores e pets das enchentes nos EUA",
+      "link": "https://www.cnnbrasil.com.br/internacional/equipes-de-resgate-usam-caiaque-para-resgatar-moradores-e-pets-das-enchentes-nos-eua/"
+    },
+    {
+      "title": "[MINAS GERAIS] Resolução ARSAE Nº 245 DE 23/12/2026 - Estadual - Minas Gerais - LegisWeb",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMT3NaZExROV9zN1VqdUY0YnRqUzVlWXhvRk8xdV9QNlE2REpxbDEzUTd3YlpYRlFGYU1nOG1hT2dtTmdoMXN4eUh4dl95TmNVLXRqcF9jLXpnRHNxRHc?oc=5"
+    },
+    {
+      "title": "[CNN BRASIL] Em pronunciamento, Lula admite custo de vida “alto” e reconhece desafios na segurança, saúde e qualidade do emprego",
+      "link": "https://www.cnnbrasil.com.br/politica/em-pronunciamento-lula-admite-custo-de-vida-alto-e-comemora-fim-das-bets-e-da-escala-6x1/"
     }
   ]
 }
